@@ -1,0 +1,124 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0d7c68, #128b94);
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.wrapper {
+  background: rgba(0, 0, 0, 0.4);
+  border-radius: 18px;
+  padding: 80px 80px;
+  max-width: 750px;
+  width: 100%;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(10px);
+}
+
+header h1 {
+  font-size: 3.5rem;
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.input-part {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.input-part .info-txt {
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+  color: #ffdf91;
+}
+
+.input-part .content {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}
+
+.input-part input {
+  flex: 1;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.5rem;
+  outline: none;
+}
+
+.input-part button {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  background: #4f9cff;
+  color: white;
+  cursor: pointer;
+  font-size: 1.2rem;
+}
+
+.input-part button:hover {
+  background: #2f79d9;
+}
+
+.weather-part {
+  text-align: center;
+}
+
+.weather-part .weather {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  text-transform: capitalize;
+}
+
+.weather-part .location {
+  font-size: 1.3rem;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+.bottom-details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.bottom-details .column {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+  padding: 12px;
+  transition: transform 0.2s ease;
+}
+
+.bottom-details .column:hover {
+  transform: translateY(-4px);
+}
+
+.bottom-details i {
+  font-size: 1.5rem;
+  color: #ffffff;
+}
+
+.bottom-details .details span {
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+.bottom-details .details p {
+  font-size: 1rem;
+  color: #ddd;
+}
